@@ -17,6 +17,6 @@ The Cambridge-1 is a 4-bit 7400 series based CPU. It features a 4-bit word size,
 
 ## Basic software:
 
-* 4-bit addition
-* Larson Scanner
-* 8-bit addition
+* 4-bit addition (to be added)
+* Larson Scanner (to be added)
+* 8-bit addition (to be added)
