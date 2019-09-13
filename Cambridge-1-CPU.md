@@ -1,5 +1,7 @@
 The Cambridge-1 is a 4-bit 7400 series based CPU. It features a 4-bit word size, blinkenlights-a-plenty, and some (slightly naughty) Arduino based cheating to virtualise the control unit. It also contains an 8-bit data and address bus with some instruction set tricks to perform 8-bit operations as well. All this at a whopping clock speed of 40Hz too.
 
+![](https://arith-matic.com/notebook/img/7400-cpu/7400-cpu-1.jpg)
+
 ## **Some useful information:**
 
 * [Instruction Set](https://github.com/arith-matic/cambridge-1/blob/master/docs/Cambridge-1%20Instruction%20Set.pdf)
