@@ -22,3 +22,5 @@ The Cambridge-1 is a 4-bit 7400 series based CPU. It features a 4-bit word size,
 * 4-bit addition (to be added)
 * Larson Scanner (to be added)
 * 8-bit addition (to be added)
+
+The hardware presented in these pages is currently © ARITH-MATIC. An open source license is currently pending.
