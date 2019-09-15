@@ -1,5 +1,3 @@
-# Basic 4-bit accumulation
-
 This code will accumulate 0-15 through the A Register. The result of each accumulation is shown in the Ouput Register
 
 Instruction  | Operand
