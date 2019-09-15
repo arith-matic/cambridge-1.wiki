@@ -1,1 +1,30 @@
-sadf
+This code will accumulate 0-255. Rather than doing this solely through the A Register (as with the 4-bit example), the accumulation is performed across a lower and upper nibble with the result stored in memory location: 11110000. The result of each accumulation is shown in the Ouput Register
+
+Instruction  | Operand
+------------- | -------------
+LDB | 0
+LDA | 0
+PFIX | 15
+STM | 0
+PFIX | 15
+LALN | 0
+LDB | 1
+CLR | 0
+ADDC | 0
+PFIX | 15
+LBUN | 0
+PFIX | 15
+STM | 0
+PFIX | `5
+LBUN | 0
+LDA | 0
+ADDC | 0
+CLR | 0
+MVAB | 0
+PFIX | 15
+LALN | 0
+PFIX | 15
+STM | 0
+OUT | 0
+PFIX | 0
+JUNC | 4
