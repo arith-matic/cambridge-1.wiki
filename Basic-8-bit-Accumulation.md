@@ -15,7 +15,7 @@ PFIX | 15
 LBUN | 0
 PFIX | 15
 STM | 0
-PFIX | `5
+PFIX | 5
 LBUN | 0
 LDA | 0
 ADDC | 0
