@@ -8,6 +8,7 @@ The Cambridge-1 is a 4-bit 7400 series based CPU. It features a 4-bit word size,
 * [System Architecture](https://github.com/arith-matic/cambridge-1/blob/master/docs/Cambridge-1%20Architecture.pdf)
 * [Cambridge-1 @ RCF19 Write Up](https://arith-matic.com/notebook/4bit-7400-homebrew-computer-cpu)
 * [Cambridge-1 Introduction Video](https://www.youtube.com/watch?v=PxbB8vK6Imk)
+* [Simulator] Coming soon...
 
 ## Future plans (in no particular order):
 
